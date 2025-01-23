@@ -1,0 +1,143 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{longtable}
+\usepackage{hyperref}
+\usepackage{xcolor} % For text coloring
+
+\begin{document}
+
+\section*{Comments: }
+
+\section*{ \textcolor{blue}{Reviewer 1} :Dr. Michael Greenwood}
+\begin{longtable}{p{0.25\textwidth} p{0.35\textwidth} p{0.3\textwidth}}
+\hline
+\textbf{Comment} & \textbf{Response} & \textbf{Relevant Section(s)} \\
+
+\hline
+This is one particular form of additive manufacturing, the physics of other methods is different. be specific. & I have mention the laser powder bed fusion In Figure 1.1. & Section 1.3 \\
+\hline
+Which has fluid flow? & I have mentioned in caption which has the fluid flow. & Section 1.5.1 \\
+\hline
+! in figure number. &  corrected !, "Solidification Process" & Section 1.5.1\\
+\hline
+ check grammar. & has been corrected. located upper of Fig 1.8, "Fluid Flow Model Development" & Section 1.6 \\
+\hline
+adapted implies change, please be more specific and more description to the captions(what is being seen) if it truely was adapted what was changed? & made adapted to taken. thanks for this, I did not know the difference in the meaning that was why I have use adapted and taken as synonyms! & Section 1.6 \\ 
+\hline
+where is this outlined in the thesis? And where is this outlined? & I have improved this pargraph, also I have made changes in the adaptive mesh section to adress the questions asked there where how I have implemented, which article I have used and what was the improvement in time and reduction in number of elements. and made a new tabel.Here I am just showing the road map to build the model and focused on overview for the reader. & Section 1.6 \\
+\hline
+this is your thesis, i suggest you use first person 'I' or third person 'This'.  please check throughout the thesis for consistency.& I have changed “we” to “this topic is …” . & Section 1.6 \\
+\hline
+where is top left from? &  I have mention that. & Section 1.6 , Fig 1.10. \\
+\hline
+maybe say that figure 2.4 illustrates the mesh re-refinement at different stages. You got me hopeful that you were going to present the computational expense and runtime reductions. & added the description here and also added the tabel 2.4 which shows the reduction in time and element also shows L2 norm between the with and without adaptive mesh. & Section 2.5 \\
+\hline
+this implies that the adaptive technique is built in.  you should be clear on what is yours and what is theirs. & I have explained what is the method they use “ parent and child” , and the idea I got from them and also I have use coordinate based. also the challenge I had and what did to make it parallel. also the article did serial and not parallel. Also I said that there was a built in static refine function in FEnics Legacy. & Section 2.5 \\
+\hline
+Which is which? & I have wrote that b is for comsol. & Section 3.2 , Fig 3.2 \\
+\hline
+not an article, it is a table. “ In Article 4.1, the … “  & I have corrected that. & Section 4.3 \\ 
+\hline
+what are the conditions that make it an excellent example to verify use for additive manufacturing? & I used a pure material example, similar to Beckermann's approach, to validate the implementation of the equations (PDEs) before extending to alloy growth in additive manufacturing. The pure material simulation is computationally simpler while retaining the same mathematical framework. Equation 4.5 for the order parameter remains unchanged, while the concentration equation (\( U \)) is replaced by a dimensionless temperature equation. The next step is to adapt these equations for alloy growth in the middle of the pool, including an inlet flow from the top, which was not explored in Beckermann's work & Section 4.3, Eq 4.5, 4.6, 4.7, 4.8 \\ 
+\hline
+what do you mean correspond, can you provide more specifics.Is there model identical? parameters? BC? etc.. & I have addressed this.I highlighted the differences between their PDEs and the ones I used, specifically noting that the convection term in my equations is not present in theirs. Furthermore, since this simulation involves a pure material, there is no concentration field; the \( U \) in my equations represents dimensionless temperature.& Section 4.8\\ 
+\hline
+ they seem fairly dissimilar really, do you explain this? &  Paragrah to explain added also I agree now that they are not similar so I explained it as also highlited in green. & Section 4.3 \\ 
+\hline
+yours or a citation? & I have cited this. & Fig. 4.2 \\ 
+\hline
+add reference. & refrence added. & Fig 4.4 \\ 
+\hline
+is it 2.1 and 2.2 or does it include the flow terms of Eq  4.1 and 4.3?& In this cahpter the aim was to first make the solidification model and then in next cahpter we add the fluid flow. note: equaitons 2.7 and 2.8 are 2.1 and 2.2 , because I added some eqautoins before that the indexing cahnged.& Chapter 5 \\
+\hline
+ was the model you used in the moose framework or in fenics?&  I have wrote this here. also moose has been removed and all repositories links  are now in Appendix a table. & Chapter 5 \\ 
+\hline
+is there a unit associated with this? &  I added meter unit. & Chapter 5 \\
+\hline
+ was paraview used for the PDAS or simply to generate the images and then directly measured?& explained that I saved the CSV fiels of value and coordiantes using export option in paraview and then used python to do analysis. & Chapter 5 \\ 
+\hline
+ All details of initial state and boundary conditions for the simulations. & Tabel 6.1 added to adress this.& Chapter 6 \\ 
+\hline
+ you need to be more clear on what is data you generated and what is images and data taken from the literature.  adapted or taken? &  I mentioned the images taken from the articel. I made it taken. & Fig 6.1 \\ 
+\hline
+ are they identical? those equations don't have a thermal gradient & I have explained the difference in previous chapters. If needed I can use instead of “identical” the word “similar”. also added the thermal gradients differnce here. & Section 6.1 \\ 
+\hline
+ broken link & corrected & Section 6.1 \\ 
+\hline
+ your's or someone elses?&  I chaned the “author’s … “ to this sentence .& Section 6.1\\ 
+\hline
+ Please provide all information about the numerics, parameters and boundary conditions in regards to this simulation. & I have added the tabel and paragraph for this. & Section 6.1 \\ 
+\hline
+  if you have using G/V it means there is an implied T field.  How is T interacting with the flow field?(per your introduction)& I explained. & Section 6.1 \\ 
+\hline
+   at what times are these figures taken? the same time? & mentioned in Figure 6.3 & Section 6.1 \\ 
+\hline
+repositories & removed the repositories from the text and summerized here Tabels in Appendix A & Appendix A \\ 
+\hline
+\end{longtable}
+
+
+\section*{\textcolor{blue}{Reviewer 2} : Dr. Stephen Tullis}
+\begin{longtable}{p{0.25\textwidth} p{0.35\textwidth} p{0.3\textwidth}}
+\hline
+\textbf{Comment} & \textbf{Response} & \textbf{Relevant Section(s)} \\
+\hline
+ FORMAT, You cannot say see some reference.& I have removed “ see Section … “ and corrected it.& Section 1.3.3\\ 
+\hline
+ LIT, So what did they see?  Flow does what do to dendrites? How? & I have added this summary form the article [36] here to address this comment.& Section 1.5 \\ 
+\hline
+  THIS WILL BE DATED SOON, also does it depend on grid resolution? & It will depend on number of elements and for instance : “ MOOSE developers tend to agree that 20,000 is the ideal number of DOFs that a single process may be responsible for.” also it is nice that people in future can compare that thier computaion power how many times got more powerful in comparison with the time now poeple does their simulation. & Section 2.4 \\
+\hline
+FORMAT table ?? & Corrected. & Section 2.4 \\ 
+\hline
+WAY TOO SMALL& I increased the tabel Size.& Tabel 2.3, section 2.4 \\ 
+\hline
+You developed it? Give details.  Or you implemented others algorithm?&  I have added this part to say what is the idea I got from the article, what is the built-in capibilty of FEnics Legacy and how I have used this ideas to build the adaptive meshing function to use in my simulations and also be used parallel on multiple cores.& Section 2.5  \\
+\hline
+ If this is yours then you'd want to quantify economy, runtime savings& In order to show the capibility and cheaper computation I have simulated 2 different system size simulation of Isothermal Phase Field Model one system is 80 by 80 and the other is 4 times increased 160 by 160. also each have done with and wihout adaptive meshing. the wall clock simulation time and number of elements shows the reduction. & Section 2.5\\
+ \hline
+ WTF you showing. & I have added the description here. & Fig 3.2, Section 3.2 \\
+ \hline
+FORMAT Size &  I increased the size. & Fig 3.3 \\
+\hline
+ So you are NOT solving for temp?  Why not?  Convection moves around the temp.YOU NEED TO BE CLEARER THAT YOU ARE NOT SOLVING A TEMP FIELD.& Highligeted in green " Note in this model, the temperature field is not explicitly solved... " . & Section 4.1 \\
+ \hline
+ buoyancy due to solidification!  ie solid fraction. So interface force? &  I did not expicitly describe this here.  & Section 4.1, Eq 4.4 \\
+ \hline
+ FORMAT sentence & end of the section 4.1,  I have rephrased the sentences and improved the grammar. & Section 4.1 \\
+ \hline
+ Not an "alternative" it is just which flow solver used in partitioned. & changed “alternative approach … “ to “Different solvers can be employed …”  & Section 4.2 \\
+ \hline
+
+Rationale???  but it's not bending! It's growing bent. Shouldn't you explain more of what's going on?  Look at vel field (and conc and temp fields) and growth rates.& I have highlited that thier PDE used and the PDE I used were different also the convection term I had for instance does not exist in their PDE. also this is pure material so there is no Concentration here, the U in my field is dimenssionless Temperature. & Section 4.3 \\ 
+\hline
+Important: I have used the pure material example like Beckerman so my equations are without concenration . I brought the pure material equations I have used for my simulation here.  & I used a pure material example, similar to Beckermann, so the equations presented here do not include concentration. This approach ensures that the PDEs are correctly implemented before extending them to simulate alloy growth under additive manufacturing conditions. The equations are computationally less expensive but follow the same mathematical framework. Equation 4.5 for the order parameter remains unchanged, while the concentration equation (\( U \)) is replaced by a dimensionless temperature equation. The reference article *"Modeling of coupled motion and growth interaction of equiaxed dendritic crystals in a binary alloy during solidification"* does not apply directly, as it focuses on alloys. The next step involves adapting these equations for alloy growth in the pool center, with an inlet flow from the top, which Beckermann did not explore.& Section 4.3 , Eq 4.5, 4.6, 4.7, 4.8\\
+\hline
+Rationale???  but it's not bending! It's growing bent.
+Shouldn't you explain more of what's going on?  Look at vel field (and conc and temp fields) and growth rates.& I highlighted the differences between their PDEs and the ones I used, particularly noting that the convection term (\(\vec{v} \cdot \nabla \phi\)) in my equations is absent in theirs. Additionally, since this simulation involves a pure material, there is no concentration field; the \( U \) in my equations represents dimensionless temperature. & Section 4.3 \\
+\hline
+ Why different shapes?  Who is right?& I have addressed in a previous comment why it is different. As for "who is right?" I cannot answer that with certainty. I did not add any answer for “who is right?" as I am not sure though if I understand thier method correctly their method is not good for convection dominated approaches. I men when the convection of heat and order parameter is stronger than the transport due to diffusion in heat and order parameter.& Section 4.3, Fig 4.2 \\ 
+ \hline
+ FONT SIZE. &  Increased the Font size. & Fig 4.4 \\
+ \hline
+ long time flip up.  Why? Note the previous sim below only goes to 100.  You weirdly go to when the boundary is screwing things up.&  I have cut the part related to the BC effects ( when the simulation terminated ) & Fig 4.4 \\
+ \hline
+ FORMAT , Sizes same.& made the same size & Fig 5.1 \\
+ \hline
+ Add scale bar & the white scale bars ( 5Mm) added to images. & Fig 5.1\\
+ \hline
+  Paraview just VIZ software!& added the description how the paraview used to extract and save csv data file from and use in python. & Chapter 5\\
+  \hline
+  FORMAT, Citation link broke   "Chapter ??"& Corrected & Section 6.1\\
+  \hline
+  Focus story on FEniCS implementation instead of MOOSE and OpenFoam& I have been asked to remove all the links to the repositories inside the thesis main text. I have removed and made it a Tabel here. & Tables in Appendix A. \\
+  \hline
+  FORMAT & I have removed the github repositories also I have added the authors names fully. this one that has been commented though was exactly told in the website of FLOW-3D to be refrenced as this in the litrature and I just copy that exactly.& Section Reference\\
+  \hline
+  Format& I have corrected the format for this. &  Section Reference\\
+  \hline
+ 
+\end{longtable}
+
+
+\end{document}
